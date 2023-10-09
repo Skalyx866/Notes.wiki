@@ -13,5 +13,8 @@ The hack worked because the motherboards were mass produced in China where the C
 ## How were investigators able to trace the chips back to the source?
 The investigators were able to trace the chips back to the source by tracing the real world paper trail. After Apple has been suspicious of network and firmware glitches, they reported it to the government who then followed it up by researching where Supermicro was getting their motherboards and could deduce that the chips were being implanted in the Chinese contractors.
 
-##Source
+## Source
 [China's spy chip](https://web.archive.org/web/20190330085155/https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies)
+
+## Things I want to know more about
+I want to know more about how the malicious hardware was even made and wondering if it can be made with any other pieces of hardware that interacts with the computer.
