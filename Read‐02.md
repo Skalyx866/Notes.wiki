@@ -10,4 +10,7 @@ The tradeoffs you'd evaluate while selecting a storage device is you either have
 ## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 I would explain that the mother board is the infrastructure of the town, complete with roads and signs. The CPU are the street lights, controlling the traffic and the speed of traffic where multiple lights are multiple cores that allow traffic to move simultaneously. The fan is the fire department, making sure nothing catches fire. RAM is the various stores that people will go to. PCI slots are the more extravagant stores where it sells a lot of cool stuff and where most of the traffic can go in and out efficiently. The hard drive is the parking lot, making sure every car has it's place, and the power supply is the power plant outside the town, making sure everything is powered.
 
+## Things I would like to know
+I would like to more about the different kinds of hardware and how they compare to other pieces of hardware and weigh which one would be the most cost-efficient.
+
 source: [How to build a PC](https://www.wikihow.com/Build-a-Computer) 
