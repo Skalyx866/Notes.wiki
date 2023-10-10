@@ -7,7 +7,7 @@ The details you are looking for when finding a motherboard which fits your proce
 ## What are the tradeoffs you’d evaluate while selecting a storage device?
 The tradeoffs you'd evaluate while selecting a storage device is you either have to choose a cheaper but slower and hotter hard drive or a more expensive but much quicker and quieter SSD.
 
-Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
+## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 I would explain that the mother board is the infrastructure of the town, complete with roads and signs. The CPU are the street lights, controlling the traffic and the speed of traffic where multiple lights are multiple cores that allow traffic to move simultaneously. The fan is the fire department, making sure nothing catches fire. RAM is the various stores that people will go to. PCI slots are the more extravagant stores where it sells a lot of cool stuff and where most of the traffic can go in and out efficiently. The hard drive is the parking lot, making sure every car has it's place, and the power supply is the power plant outside the town, making sure everything is powered.
 
 source: [How to build a PC](https://www.wikihow.com/Build-a-Computer) 
