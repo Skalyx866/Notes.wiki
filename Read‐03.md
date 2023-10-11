@@ -13,4 +13,7 @@ The Complimentary Metal-Oxide Semiconductor (CMOS) is the flashed ROM memory hav
 ## What is the CMOS battery?
 The CMOS battery is the electrical storage that is used to preserve the user settings in the flash ROM of the CMOS and can power it up.
 
+## Things that I would like to know more about
+I would like to learn more about how hardware more interacts with each other.
+
 Source: [Howtogeek - What is BIOS](https://www.learncomputerscienceonline.com/bios/)
