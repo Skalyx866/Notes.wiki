@@ -19,5 +19,5 @@ The WRT54GL model does still get occasional update from Linksys to this day.
 
 Source: [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
 
-##Things I would like to know more about
+## Things I would like to know more about
 I would like to more about the hardware of routers and modems and why the different bands of frequencies that would help me make a more educated decision on choosing a router.
