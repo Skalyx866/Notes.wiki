@@ -9,3 +9,5 @@ If you don't have access to the internet but you are still connected, you can us
 
 Source: [Professor Messer: Microsoft Command Line Tools – CompTIA A+ 220-1002 – 1.4](https://www.professormesser.com/free-a-plus-training/220-1002/microsoft-command-line-tools/)
 
+## Things I would like to know more about
+I am not familiar with the command prompt as much as I am familiar with the terminal, so I would like to learn more about the different things that the command prompt can do.
