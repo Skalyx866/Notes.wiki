@@ -9,7 +9,7 @@ Allow All: Shows all traffic from everything on the network
 ## What is Port Forwarding?
 Port forwarding is forwarding a port on the computer or VM to the router so it can be discovered over the internet.
 
-##What I would like to know more about
+## What I would like to know more about
 I would like to experiment more with the promiscuous modes on the VMs and see what they do
 
 Source: [VirtualBox Network Settings Guide](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
